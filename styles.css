@@ -142,3 +142,11 @@ blockquote.lydia{margin:20px 0;padding:14px 20px;border-left:5px solid var(--gol
   .enroll{font-size:.92rem}
   .enroll th,.enroll td{padding:10px 12px}
 }
+
+.mchanga-box{background:#fff;border-radius:var(--r);padding:28px 30px;border:2px solid var(--red);margin:28px 0 8px;box-shadow:0 6px 20px rgba(80,30,10,.08)}
+.mchanga-box h3{margin-top:.2em}
+.fund-meter{height:18px;background:var(--red-l);border-radius:999px;overflow:hidden;margin:16px 0 10px}
+.fund-meter-fill{height:100%;width:53%;background:var(--red);border-radius:999px}
+.fund-totals{font-size:1.15rem;margin:0 0 8px}
+.mchanga-box .btn{margin-top:4px}
+.paybox .btn{margin:8px 0 12px}

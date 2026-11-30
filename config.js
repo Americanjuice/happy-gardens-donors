@@ -3,6 +3,8 @@ window.HG = {
   donorEmail: "friendsofhappygardens@gmail.com",
   // No End To Love accepts donations on the school's behalf via Every.org.
   paymentLink: "https://www.every.org/noendtolove/f/every-child-deserves",
+  // Lydia Onyango's M-Changa fundraiser, Education and a meal for all.
+  mchangaLink: "https://www.mchanga.africa/fundraiser/98566",
   // HighLevel form ID (optional, later). Empty = built-in email form.
   hlFormId: ""
 };

@@ -9,5 +9,4 @@ window.HG = {
   hlFormId: ""
 };
 // When false, the review banner and yellow [TO CONFIRM] tags are hidden.
-// Left on for this preview branch so Jason can see it is a review draft.
-window.HG_REVIEW_MODE = true;
+window.HG_REVIEW_MODE = false;

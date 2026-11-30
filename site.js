@@ -7,6 +7,9 @@ document.querySelectorAll('.ph').forEach(function(el){
   if(src){el.style.backgroundImage='url('+src+')';el.classList.add('has-img');}
   else if(window.HG_REVIEW_MODE&&el.getAttribute('data-photo')){var s=document.createElement('span');s.className='ph-label';s.textContent='Photo needed from Lydia: '+el.getAttribute('data-photo');el.appendChild(s);}
 });
+document.querySelectorAll('[data-mchanga]').forEach(function(a){
+  if(cfg.mchangaLink){a.href=cfg.mchangaLink;a.target='_blank';a.rel='noopener';}
+});
 document.querySelectorAll('[data-pay]').forEach(function(a){
   if(cfg.paymentLink){a.href=cfg.paymentLink;a.target='_blank';a.rel='noopener';}
   else{a.href='#donate-form';}

@@ -115,8 +115,6 @@ address{font-style:normal;font-size:1.05rem}
 @media (max-width:860px){.give-intro{grid-template-columns:1fr}.poster-link img{max-width:320px;margin:0 auto}}
 
 .hero-photo.plain{background:linear-gradient(135deg,#2f7d32,#7aa63a 60%,#e0a526)}
-.tbc{display:inline-block;background:#fff3c4;color:#6a4b00;border:1px dashed #c99a00;border-radius:6px;padding:0 6px;font-size:.78em;font-family:"Trebuchet MS",Arial,sans-serif;font-weight:700;margin-left:4px;vertical-align:middle}
-.no-review .tbc{display:none}
 .regions{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:28px}
 .region{background:#fff;border-radius:var(--r);padding:22px;border-top:4px solid var(--gold);box-shadow:0 4px 14px rgba(30,60,20,.06)}
 .region h3{margin:0 0 8px}.region p{margin:0 0 10px;color:var(--muted);font-size:.95rem}
@@ -130,7 +128,6 @@ address{font-style:normal;font-size:1.05rem}
 @media(max-width:640px){.contact-form .row{grid-template-columns:1fr}}
 blockquote.lydia{margin:20px 0;padding:14px 20px;border-left:5px solid var(--gold);background:#fff;border-radius:8px;font-style:italic}
 .contact-form label{color:var(--ink)}
-.need .amt .tbc{font-size:.45em;padding:2px 6px}
 
 .enroll-wrap{overflow-x:auto;margin-top:24px;border-radius:var(--r);box-shadow:0 6px 20px rgba(80,30,10,.08)}
 .enroll{width:100%;border-collapse:collapse;background:#fff;min-width:560px}

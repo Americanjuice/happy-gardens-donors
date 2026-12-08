@@ -147,3 +147,41 @@ blockquote.lydia{margin:20px 0;padding:14px 20px;border-left:5px solid var(--gol
 .fund-totals{font-size:1.15rem;margin:0 0 8px}
 .mchanga-box .btn{margin-top:4px}
 .paybox .btn{margin:8px 0 12px}
+
+/* Font fix, 8 December 2026: Jason's standing rule, no text smaller than 18pt (24px on screen).
+ * Root raised from the 16px default to 24px, so every rem-based size grows 1.5x
+ * (body 17px -> 24px, h3 20px -> 30px, h1/h2 scale too). Selectors that were below
+ * 1rem are lifted to 1rem (= 24px). Remove this block to roll back. */
+html{font-size:24px}
+body{font-size:24px}
+.eyebrow,.photo-strip figcaption,.small,.nav a,.footer,.hero-stats span,.need .dtl,.video figcaption,
+.review-banner,.ph-label,.form-slot,.region p,.contact-form label,.contact-form input,.contact-form select,
+.contact-form textarea,.enroll,.enroll thead th,button,input,select,textarea{font-size:1rem}
+button,.contact-form button{font-family:inherit}
+/* Layout fixes for the larger text */
+.site-header .header-inner{min-height:64px;height:auto;padding-top:8px;padding-bottom:8px;gap:12px}
+.brand-mark{flex:none}
+@media (max-width:860px){
+  .nav{top:100%}
+  .header-inner{flex-wrap:wrap}
+  .brand{min-width:0}
+}
+.paybox dl{grid-template-columns:max-content minmax(0,1fr)}
+.paybox dd{overflow-wrap:anywhere}
+/* Grid/flex children may shrink below the min-content width of long <select> options,
+ * so the contact form and its column stay inside the screen at the larger text size. */
+.two-col>*,.contact-form,.contact-form .row>*,.contact-form label{min-width:0}
+.contact-form input,.contact-form select,.contact-form textarea{max-width:100%;min-width:0}
+/* Header layout at the larger text: each nav item stays on one line; the brand sits on
+ * its own centered line and the nav links wrap onto lines below it (desktop). */
+.nav a{white-space:nowrap}
+@media (min-width:861px){
+  .site-header .header-inner{flex-wrap:wrap;justify-content:center;row-gap:4px;max-width:none;padding-left:12px;padding-right:12px}
+  .site-header .brand{flex:0 0 100%;justify-content:center}
+  .site-header .nav{flex-wrap:wrap;justify-content:center;gap:8px 22px}
+}
+@media (max-width:860px){
+  .site-header .header-inner{flex-wrap:nowrap;align-items:center}
+  .site-header .brand{flex:1 1 auto;min-width:0}
+  .site-header .nav-toggle{flex:none;margin-left:auto}
+}
